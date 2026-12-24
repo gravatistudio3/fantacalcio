@@ -1,0 +1,343 @@
+{
+ "stagione": "2026-27",
+ "moduli": [
+  "343",
+  "352",
+  "433",
+  "442",
+  "451",
+  "532",
+  "541"
+ ],
+ "squadre": {
+  "Cemento Armato": {
+   "lega": "fantagrest squali stagione 2",
+   "max_sostituzioni": 5,
+   "regole": {
+    "gol_subito": -1,
+    "rigore_segnato": 3,
+    "rigore_sbagliato": -3,
+    "rigore_parato": 3,
+    "ammonizione": -0.5,
+    "espulsione": -1,
+    "assist_standard": 1,
+    "autogol": -2,
+    "porta_inviolata": 1,
+    "gol": {
+     "P": 3,
+     "D": 3,
+     "C": 3,
+     "A": 3
+    },
+    "assist_soft": 0.5,
+    "assist_gold": 1,
+    "player_of_the_match": 1
+   },
+   "modificatore_difesa": null,
+   "rosa": [
+    {
+     "nome": "De Marzi",
+     "squadra": "Roma",
+     "ruolo": "P"
+    },
+    {
+     "nome": "Gollini",
+     "squadra": "Roma",
+     "ruolo": "P"
+    },
+    {
+     "nome": "Svilar",
+     "squadra": "Roma",
+     "ruolo": "P"
+    },
+    {
+     "nome": "Akanji",
+     "squadra": "Inter",
+     "ruolo": "D"
+    },
+    {
+     "nome": "Kempf",
+     "squadra": "Como",
+     "ruolo": "D"
+    },
+    {
+     "nome": "Mancini",
+     "squadra": "Roma",
+     "ruolo": "D"
+    },
+    {
+     "nome": "Ndicka",
+     "squadra": "Roma",
+     "ruolo": "D"
+    },
+    {
+     "nome": "Olivera",
+     "squadra": "Napoli",
+     "ruolo": "D"
+    },
+    {
+     "nome": "Rrahmani",
+     "squadra": "Napoli",
+     "ruolo": "D"
+    },
+    {
+     "nome": "Scalvini",
+     "squadra": "Atalanta",
+     "ruolo": "D"
+    },
+    {
+     "nome": "Stones",
+     "squadra": "Inter",
+     "ruolo": "D"
+    },
+    {
+     "nome": "Ederson D.S.",
+     "squadra": "Atalanta",
+     "ruolo": "C"
+    },
+    {
+     "nome": "Ferguson",
+     "squadra": "Bologna",
+     "ruolo": "C"
+    },
+    {
+     "nome": "Frattesi",
+     "squadra": "Lazio",
+     "ruolo": "C"
+    },
+    {
+     "nome": "Gudmundsson A.",
+     "squadra": "Lazio",
+     "ruolo": "C"
+    },
+    {
+     "nome": "McTominay",
+     "squadra": "Napoli",
+     "ruolo": "C"
+    },
+    {
+     "nome": "Pisilli",
+     "squadra": "Roma",
+     "ruolo": "C"
+    },
+    {
+     "nome": "Vlasic",
+     "squadra": "Torino",
+     "ruolo": "C"
+    },
+    {
+     "nome": "Zaccagni",
+     "squadra": "Lazio",
+     "ruolo": "C"
+    },
+    {
+     "nome": "Davis K.",
+     "squadra": "Udinese",
+     "ruolo": "A"
+    },
+    {
+     "nome": "De Ketelaere",
+     "squadra": "Atalanta",
+     "ruolo": "A"
+    },
+    {
+     "nome": "Diao",
+     "squadra": "Como",
+     "ruolo": "A"
+    },
+    {
+     "nome": "Douvikas",
+     "squadra": "Como",
+     "ruolo": "A"
+    },
+    {
+     "nome": "Krstovic",
+     "squadra": "Atalanta",
+     "ruolo": "A"
+    },
+    {
+     "nome": "Laurientè",
+     "squadra": "Sassuolo",
+     "ruolo": "A"
+    }
+   ]
+  },
+  "Cemento Armato 2": {
+   "lega": "FCDMSCDC",
+   "max_sostituzioni": 5,
+   "regole": {
+    "gol_subito": -1,
+    "rigore_segnato": 3,
+    "rigore_sbagliato": -3,
+    "rigore_parato": 3,
+    "ammonizione": -0.5,
+    "espulsione": -1,
+    "assist_standard": 1,
+    "autogol": -2,
+    "porta_inviolata": 1,
+    "gol": {
+     "P": 6,
+     "D": 3,
+     "C": 3,
+     "A": 3
+    },
+    "assist_soft": 1,
+    "assist_gold": 1.5,
+    "player_of_the_match": 0.5
+   },
+   "modificatore_difesa": {
+    "min_difensori": 4,
+    "migliori_difensori": 3,
+    "soglie": [
+     [
+      7,
+      5
+     ],
+     [
+      6.75,
+      4
+     ],
+     [
+      6.5,
+      3
+     ],
+     [
+      6.25,
+      2
+     ],
+     [
+      6,
+      1
+     ]
+    ]
+   },
+   "rosa": [
+    {
+     "nome": "Butez",
+     "squadra": "Como",
+     "ruolo": "P"
+    },
+    {
+     "nome": "Sanchez Ro.",
+     "squadra": "Como",
+     "ruolo": "P"
+    },
+    {
+     "nome": "Vigorito",
+     "squadra": "Como",
+     "ruolo": "P"
+    },
+    {
+     "nome": "Diego Carlos",
+     "squadra": "Parma",
+     "ruolo": "D"
+    },
+    {
+     "nome": "Doekhi",
+     "squadra": "Lazio",
+     "ruolo": "D"
+    },
+    {
+     "nome": "Kempf",
+     "squadra": "Como",
+     "ruolo": "D"
+    },
+    {
+     "nome": "Obert",
+     "squadra": "Cagliari",
+     "ruolo": "D"
+    },
+    {
+     "nome": "Scalvini",
+     "squadra": "Atalanta",
+     "ruolo": "D"
+    },
+    {
+     "nome": "Stones",
+     "squadra": "Inter",
+     "ruolo": "D"
+    },
+    {
+     "nome": "Valle",
+     "squadra": "Como",
+     "ruolo": "D"
+    },
+    {
+     "nome": "Zortea",
+     "squadra": "Bologna",
+     "ruolo": "D"
+    },
+    {
+     "nome": "Bernardeschi",
+     "squadra": "Bologna",
+     "ruolo": "C"
+    },
+    {
+     "nome": "De Bruyne",
+     "squadra": "Napoli",
+     "ruolo": "C"
+    },
+    {
+     "nome": "Ederson D.S.",
+     "squadra": "Atalanta",
+     "ruolo": "C"
+    },
+    {
+     "nome": "Frattesi",
+     "squadra": "Lazio",
+     "ruolo": "C"
+    },
+    {
+     "nome": "Ndour",
+     "squadra": "Fiorentina",
+     "ruolo": "C"
+    },
+    {
+     "nome": "Oulai",
+     "squadra": "Fiorentina",
+     "ruolo": "C"
+    },
+    {
+     "nome": "Vlasic",
+     "squadra": "Torino",
+     "ruolo": "C"
+    },
+    {
+     "nome": "Zambo Anguissa",
+     "squadra": "Napoli",
+     "ruolo": "C"
+    },
+    {
+     "nome": "Boga",
+     "squadra": "Juventus",
+     "ruolo": "A"
+    },
+    {
+     "nome": "Cutrone",
+     "squadra": "Monza",
+     "ruolo": "A"
+    },
+    {
+     "nome": "De Ketelaere",
+     "squadra": "Atalanta",
+     "ruolo": "A"
+    },
+    {
+     "nome": "Maldini",
+     "squadra": "Cagliari",
+     "ruolo": "A"
+    },
+    {
+     "nome": "Malen",
+     "squadra": "Roma",
+     "ruolo": "A"
+    },
+    {
+     "nome": "Stulic",
+     "squadra": "Lecce",
+     "ruolo": "A"
+    }
+   ]
+  }
+ }
+}
